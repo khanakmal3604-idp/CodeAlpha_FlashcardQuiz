@@ -1,0 +1,2 @@
+5cff9956f50a8b650daf926f4ed497310f142a4e279145ceee09b4f45deba5d0  release/RecallIQ.apk
+c08fe11dbac96fb667228ba821407aa43cb43718e2ed2c4c2283b82bbe067987  release/RecallIQ.html
