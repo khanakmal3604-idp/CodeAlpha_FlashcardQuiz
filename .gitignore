@@ -1,0 +1,13 @@
+node_modules/
+dist/
+android/build/
+*.keystore
+*.jks
+*.p12
+*.password
+.env*
+*.log
+.DS_Store
+.vscode/
+.idea/
+test-results/
